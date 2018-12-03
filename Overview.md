@@ -17,6 +17,18 @@ The [common library functions](./common-functions) section explains how to use L
 #### Create your own types of EVMDDs
 One unique selling point of LEMON is the ability to generate your own type of EVMDD by implementing the underlying specialization of the Monoid class. The [expert library functions](./expert-functions) section explains how to do this in detail.
 
+### Caveats
+There are some caveats when using this library to work in your code. Most of these are documented in the issue section, but the most important ones are also mentioned here:
+
+#### User-defined operators
+
+#### Managing memory and memory consumption
+
+#### Exploiting additivity of operators
+
+
+
+
 
 
 
