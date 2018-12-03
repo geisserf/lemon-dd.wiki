@@ -70,4 +70,4 @@ Both EVMDD types requested: Writing product EVMDD.
 
 ## Using file input instead of terminal input
 As with all Unix like systems you can also use a file instead of terminal input.
-[example_input](/uploads/5703d76da111c5931493a0ad4f6caa0a/example_input) is a file which corresponds to the example above. To process this file, just call `./lemon < example_input`.
+[example_input](https://github.com/geisserf/lemon-dd/blob/master/example_input) is a file which corresponds to the example above. To process this file, just call `./lemon < example_input`.
