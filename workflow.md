@@ -1,5 +1,5 @@
 # Development workflow
-We use the [issue-tracker](https://gkigit.informatik.uni-freiburg.de/bwright/Numeric-Catamorphism/issues) to discuss all plans, changes and progress.
+We use the [issue-tracker](https://github.com/geisserf/lemon-dd/issues) to discuss all plans, changes and progress.
 
 If you are about to develop some enhancement or fix some bug, you should stick to the following workflow:
 
