@@ -1,5 +1,7 @@
 Welcome to the lemon-dd wiki!
 
+Note: To view mathematical equations in this wiki we recommend the [github-mathjax](https://github.com/orsharir/github-mathjax) extension.
+
 **This page is currently under construction**
 
 ### What is this?
