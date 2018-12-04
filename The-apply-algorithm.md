@@ -82,10 +82,6 @@ This also means that make_terminal_evmdd is a promising candidate for a place
 where division by zero can happen, since this is the only place where the
 division operator / is applied.
 
-As a side note, issue #23 is concerned with a more intelligent terminal_case
-check, since we can also immediately compute the resulting evmdd for more cases
-than when both evmdds represent constants.
-
 That being said, what's left is to handle the recursive case. For this, we
 call sub_evmdds for both evmdds left and right which returns two list of
 evmdds: one evmdd for each child. The sub_evmdd(f, g) function basically
