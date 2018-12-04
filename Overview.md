@@ -26,6 +26,8 @@ There are some caveats when using this library to work in your code. Most of the
 
 #### Exploiting additivity of operators
 
+### For developers
+If you want to contribute to the LEMON project, please read [the corresponding wiki section](./for-developers)
 
 
 
