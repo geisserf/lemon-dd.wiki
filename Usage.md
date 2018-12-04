@@ -16,12 +16,12 @@ Enter the ordering relation between variables, separated by spaces. The first va
 Example: if your EVMDD has 3 variables a,b,c and you want b to appear at the top and a at the bottom, then enter: `b c a`.
 
 ### Arithmetic Expression
-If you **do not** want to generate an EVMDD (or the combination) for an arithmetic expression, leave this empty. For more information about specification of the grammar, see [here](expressions).
+If you **do not** want to generate an EVMDD (or the combination) for an arithmetic expression, leave this empty. For more information about specification of the grammar, see [here](expression-syntax).
 
 Example: `a+(b*(2*c))`
 
 ### Conditional Effects
-If you **do not** want to generate an EVMDD (or the combination) for conditional effects (which correspond to logical expressions), leave this empty. Otherwise, each conditional effect is entered in a separate line. For more information about specification of the grammar, see [here](expressions).
+If you **do not** want to generate an EVMDD (or the combination) for conditional effects (which correspond to logical expressions), leave this empty. Otherwise, each conditional effect is entered in a separate line. For more information about specification of the grammar, see [here](expression-syntax).
 
 Example:
 ```
