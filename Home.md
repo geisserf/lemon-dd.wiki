@@ -36,6 +36,7 @@ In our own research during the development of LEMON, we were mostly concerned wi
 - The [CUDD](https://github.com/ivmai/cudd) package supports binary decision diagrams (BDDs), algebraic decision diagrams (ADDs), and Zero-Suppressed BDDs (ZDDs). The package is one of the most sophisticated decision diagram libraries and is used for research in various areas of computer science. 
 
 #### Exploiting additivity of operators
+Be aware of issue [#7](../issues/7) when you want to exploit the additive property of EVMDDs.
 
 ### For developers
 If you want to contribute to the LEMON project, please read [the corresponding wiki section](./for-developers)
