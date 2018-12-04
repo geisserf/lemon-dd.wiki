@@ -21,10 +21,14 @@ One unique selling point of LEMON is the ability to generate your own type of EV
 There are some caveats when using this library to work in your code. Most of these are documented in the issue section, but the most important ones are also mentioned here:
 
 #### User-defined operators
+One of the great features of a decision diagram is that they can be easily extended to new operators. Especially for EVMDDs defined over Monoids it is easy to come up with new operators defined over the underlying Monoid (see also  the [expert library functions](./expert-functions) section). While LEMON makes it easy to define new Monoids, defining a new operator (such as addition over natural numbers or logical and over Boolean values) is rather cumbersome and currently requires adapting many parts of the code.
+
+See also issue [#6](../issues/6).
 
 #### Managing memory and memory consumption
-See issue [#4](../issues/4) and [#5](../issues/5).
 Most applications with decision diagrams construct a decision diagram and modify it during runtime, often resulting in the generation of very large decision diagrams. A major factor in making this process efficient and fast is to reduce the memory footprint of a decision diagrams and to manage the memory efficiently.
+
+See also issue [#4](../issues/4) and [#5](../issues/5).
 
 In our own research during the development of LEMON, we were mostly concerned with the generation and subsequent evaluation of decision diagrams, and not necessarily in their modification. Therefore the library currently lacks a garbage collection and does not efficiently handle memory consumption. While we hope to solve this issue rather soon, we want to refer to two other libraries which are also often used in research and better suited for subsequent modification of large decision diagrams:
 
@@ -35,9 +39,3 @@ In our own research during the development of LEMON, we were mostly concerned wi
 
 ### For developers
 If you want to contribute to the LEMON project, please read [the corresponding wiki section](./for-developers)
-
-
-
-
-
-
