@@ -1,4 +1,4 @@
-# Expressions
+# Expression syntax
 Our arithmetic and logical expressions are infix-expressions and use the following [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form):
 ```
 Expression --> (P | LogicEXP) (BinaryOP P)*
