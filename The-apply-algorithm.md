@@ -39,7 +39,7 @@ library, as most functions often consist of a chain of operators. Let's first
 take a look at its pseudocode and then associate different parts of it with the
 corresponding code in evmdd.h
 
-
+```
 apply(EVMDD left, EVMDD right, OP oper):
     if terminal_case(left, right, oper):
         return make_terminal_evmdd(left, right, oper)
@@ -58,7 +58,7 @@ apply(EVMDD left, EVMDD right, OP oper):
     EVMDD result = create_evmdd(root_level, var, new_children)
     cache(left, right, oper) = result
     return result
-
+```
 
 I've included caching of evmdds in the pseudocode for the sake of completeness,
 but this is not really relevant to understand how apply works, so we will just
